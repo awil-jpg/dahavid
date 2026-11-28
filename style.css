@@ -90,37 +90,16 @@ header p {
     background: rgba(255,255,255,0.04);
 }
 
-/* ZONE 1 */
-
 .zone-1 {
-    clip-path: polygon(
-        0 0,
-        33% 0,
-        28% 100%,
-        0 100%
-    );
+    clip-path: polygon(0 0, 33% 0, 18% 100%, 0 100%);
 }
-
-/* ZONE 2 */
 
 .zone-2 {
-    clip-path: polygon(
-        33% 0,
-        77% 0,
-        72% 100%,
-        17% 100%
-    );
+    clip-path: polygon(33% 0, 77% 0, 62% 100%, 18% 100%);
 }
 
-/* ZONE 3 */
-
 .zone-3 {
-    clip-path: polygon(
-        77% 0,
-        100% 0,
-        100% 100%,
-        72% 100%
-    );
+    clip-path: polygon(77% 0, 100% 0, 100% 100%, 62% 100%);
 }
 
 /* FOOTER */
