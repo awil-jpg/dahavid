@@ -91,11 +91,11 @@ header p {
 }
 
 .zone-1 {
-    clip-path: polygon(0 0, 33% 0, 10% 100%, 0 100%);
+    clip-path: polygon(0 0, 33% 0, 16% 100%, 0 100%);
 }
 
 .zone-2 {
-    clip-path: polygon(33% 0, 77% 0, 60% 100%, 10% 100%);
+    clip-path: polygon(33% 0, 77% 0, 60% 100%, 16% 100%);
 }
 
 .zone-3 {
