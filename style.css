@@ -1,5 +1,7 @@
 
-/* RESET */
+/* =========================
+   RESET
+========================= */
 
 * {
     margin: 0;
@@ -7,22 +9,24 @@
     box-sizing: border-box;
 }
 
-/* PAGE */
+/* =========================
+   PAGE
+========================= */
 
 body {
     font-family: Arial, sans-serif;
     background: #050505;
-    overflow: hidden;
     color: white;
+    overflow: hidden;
 }
 
-/* IMAGE PLEIN ECRAN */
+/* =========================
+   IMAGE PLEIN ÉCRAN
+========================= */
 
 .univers {
     position: fixed;
     inset: 0;
-    width: 100%;
-    height: 100%;
     overflow: hidden;
 }
 
@@ -31,11 +35,12 @@ body {
     height: 100%;
     object-fit: cover;
     display: block;
-
     animation: zoomImage 12s ease-in-out infinite alternate;
 }
 
-/* TITRE */
+/* =========================
+   TITRE
+========================= */
 
 header {
     position: absolute;
@@ -44,7 +49,6 @@ header {
     width: 100%;
     text-align: center;
     z-index: 10;
-
     animation: apparition 1.5s ease forwards;
 }
 
@@ -52,34 +56,33 @@ header h1 {
     font-size: clamp(55px, 10vw, 130px);
     font-weight: 900;
     letter-spacing: 12px;
-
     color: white;
 
     text-shadow:
-        0 0 10px rgba(255,255,255,0.5),
-        0 0 30px rgba(255,255,255,0.3);
+        0 0 10px rgba(255, 255, 255, 0.5),
+        0 0 30px rgba(255, 255, 255, 0.3);
 }
 
 header p {
+    margin-top: 5px;
     font-size: 18px;
     letter-spacing: 12px;
-    margin-top: 5px;
     opacity: 0.8;
 }
 
-/* LES TROIS ZONES */
+/* =========================
+   LES TROIS ZONES
+========================= */
 
 .zone {
     position: absolute;
     inset: 0;
-
     cursor: pointer;
 
     backdrop-filter: brightness(0.65);
 
     transition:
         backdrop-filter 0.5s ease,
-        filter 0.5s ease,
         background 0.5s ease;
 
     animation: apparition 2s ease forwards;
@@ -87,12 +90,21 @@ header p {
 
 .zone:hover {
     backdrop-filter: brightness(1.2);
-    background: rgba(255,255,255,0.04);
+    background: rgba(255, 255, 255, 0.04);
 }
 
+/* Zone 1 */
+
 .zone-1 {
-    clip-path: polygon(0 0, calc(33% + 4px) 0, calc(33% + 4px) 100%, 0 100%);
+    clip-path: polygon(
+        0 0,
+        calc(33% + 4px) 0,
+        calc(33% + 4px) 100%,
+        0 100%
+    );
 }
+
+/* Zone 2 */
 
 .zone-2 {
     clip-path: polygon(
@@ -103,6 +115,8 @@ header p {
     );
 }
 
+/* Zone 3 */
+
 .zone-3 {
     clip-path: polygon(
         calc(77% - 10px) 0,
@@ -111,7 +125,10 @@ header p {
         calc(77% - 10px) 100%
     );
 }
-/* FOOTER */
+
+/* =========================
+   FOOTER
+========================= */
 
 footer {
     position: absolute;
@@ -119,7 +136,6 @@ footer {
     left: 0;
     width: 100%;
     text-align: center;
-
     z-index: 10;
 
     font-size: 12px;
@@ -129,9 +145,9 @@ footer {
     animation: apparition 2.5s ease forwards;
 }
 
-/* ANIMATIONS */
-
-/* Apparition progressive */
+/* =========================
+   ANIMATIONS
+========================= */
 
 @keyframes apparition {
     from {
@@ -145,8 +161,6 @@ footer {
     }
 }
 
-/* Zoom lent de l'image */
-
 @keyframes zoomImage {
     from {
         transform: scale(1);
@@ -157,10 +171,11 @@ footer {
     }
 }
 
-/* MOBILE */
+/* =========================
+   VERSION MOBILE
+========================= */
 
 @media (max-width: 600px) {
-
     header {
         top: 10%;
     }
@@ -170,12 +185,11 @@ footer {
     }
 
     header p {
-        letter-spacing: 6px;
         font-size: 13px;
+        letter-spacing: 6px;
     }
 
     footer {
         font-size: 10px;
     }
-
 }
