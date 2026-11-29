@@ -109,8 +109,8 @@ header p {
 .zone-2 {
     clip-path: polygon(
         calc(33% + 4px) 0,
-        calc(77% - 10px) 0,
-        calc(77% - 10px) 100%,
+        calc(77% - 25px) 0,
+        calc(77% - 25px) 100%,
         calc(33% + 4px) 100%
     );
 }
@@ -119,7 +119,7 @@ header p {
 
 .zone-3 {
     clip-path: polygon(
-        calc(77% - 10px) 0,
+        calc(77% - 25px) 0,
         100% 0,
         100% 100%,
         calc(77% - 10px) 100%
