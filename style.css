@@ -91,17 +91,26 @@ header p {
 }
 
 .zone-1 {
-    clip-path: polygon(0 0, 33% 0, 33% 100%, 0 100%);
+    clip-path: polygon(0 0, calc(33% + 4px) 0, calc(33% + 4px) 100%, 0 100%);
 }
 
 .zone-2 {
-    clip-path: polygon(33% 0, 77% 0, 77% 100%, 33% 100%);
+    clip-path: polygon(
+        calc(33% + 4px) 0,
+        calc(77% - 10px) 0,
+        calc(77% - 10px) 100%,
+        calc(33% + 4px) 100%
+    );
 }
 
 .zone-3 {
-    clip-path: polygon(77% 0, 100% 0, 100% 100%, 77% 100%);
+    clip-path: polygon(
+        calc(77% - 10px) 0,
+        100% 0,
+        100% 100%,
+        calc(77% - 10px) 100%
+    );
 }
-
 /* FOOTER */
 
 footer {
