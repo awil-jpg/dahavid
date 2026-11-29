@@ -187,8 +187,38 @@ footer {
     padding: 30px;
 }
 
-@media (orientation: portrait) and (max-width: 900px) {
-    .rotation-message {
-        display: flex;
-    }
+.rotation-message.visible {
+    display: flex;
+}
+
+.rotation-content {
+    animation: apparition 1s ease forwards;
+}
+
+.rotation-icon {
+    font-size: 65px;
+    margin-bottom: 25px;
+}
+
+.rotation-content h2 {
+    font-size: 25px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.rotation-content p {
+    font-size: 15px;
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+.rotation-arrow {
+    font-size: 45px;
+    margin-top: 25px;
+    animation: tourner 2s ease-in-out infinite;
+}
+
+@keyframes tourner {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(90deg); }
 }
