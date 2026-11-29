@@ -1,15 +1,19 @@
+const message = document.querySelector(".rotation-message");
+const orientation = window.matchMedia("(orientation: portrait)");
 
-// Wait until the HTML is fully loaded
-document.addEventListener("DOMContentLoaded", () => {
+function verifierOrientation() {
+    if (orientation.matches) {
+        message.classList.add("visible");
+    } else {
+        message.classList.remove("visible");
+    }
+}
 
-    // Select elements
-    const button = document.querySelector("button");
+// Vérification au chargement
+verifierOrientation();
 
-    // Button click event
-    button.addEventListener("click", () => {
-        alert("Hello, world!");
-    });
+// Vérification à chaque changement d'orientation
+orientation.addEventListener("change", verifierOrientation);
 
-button.addEventListener("click", () => {
-    window.open("https://www.google.com", "_blank");
-});
+// Vérification supplémentaire lors du redimensionnement
+window.addEventListener("resize", verifierOrientation);
