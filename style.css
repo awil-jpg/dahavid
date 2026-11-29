@@ -172,25 +172,23 @@ footer {
     }
 }
 
-/* =========================
-   VERSION MOBILE
-========================= */
+/* ÉCRAN DE ROTATION */
 
-@media (max-width: 600px) {
-    header {
-        top: 10%;
-    }
+.rotation-message {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: #050505;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
 
-    header h1 {
-        letter-spacing: 5px;
-    }
-
-    header p {
-        font-size: 13px;
-        letter-spacing: 6px;
-    }
-
-    footer {
-        font-size: 10px;
+@media (orientation: portrait) and (max-width: 900px) {
+    .rotation-message {
+        display: flex;
     }
 }
